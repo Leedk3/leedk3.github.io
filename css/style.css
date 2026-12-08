@@ -892,6 +892,11 @@ header nav.container {
     object-fit: unset;
 }
 
+.gallery-item img.gallery-image--award {
+    object-fit: contain;
+    background: #F4F4F4;
+}
+
 .gallery-caption {
     padding: 12px;
     font-size: 0.9rem;
@@ -959,7 +964,8 @@ header nav.container {
     text-align: center;
 }
 
-.project-text-banner .iso-code {
+.project-text-banner .iso-code,
+.project-text-banner .project-code {
     color: #FFFFFF;
     font-size: 2rem;
     font-weight: 700;
@@ -1009,6 +1015,11 @@ header nav.container {
     font-weight: 700;
     border-radius: 4px;
     margin-bottom: 5px;
+}
+
+.project-tag--completed {
+    background: #3B3F4C;
+    color: #D0D0D0;
 }
 
 .project-info h3 {
@@ -1109,6 +1120,7 @@ header nav.container {
     .project-item {
         flex-direction: column;
     }
+
     .project-image {
         max-width: 100%;
     }
